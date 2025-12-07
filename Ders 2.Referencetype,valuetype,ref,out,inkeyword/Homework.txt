@@ -1,0 +1,8 @@
+Calculator   
+Add 
+Mult
+Div
+Subt 
+funksiyalari olsun
+ve switch istifade ederek 
+kalkulyator yazmaq lazimdir.

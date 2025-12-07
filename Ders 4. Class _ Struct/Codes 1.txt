@@ -1,0 +1,52 @@
+// struct and class
+
+
+// DateTime, DateOnly, TimeOnly, TimeSpan, Random
+
+//Console.WriteLine(DateTime.Now);
+//Console.WriteLine(DateTime.UtcNow);
+//Console.WriteLine(DateTime.Today);
+
+//Console.WriteLine(DateTime.Now.TimeOfDay);
+//Console.WriteLine(DateTime.Now.DayOfWeek);
+//Console.WriteLine(DateTime.Now.DayOfYear);
+//Console.WriteLine(DateTime.Now.Day);
+//Console.WriteLine(DateTime.Now.Month);
+//Console.WriteLine(DateTime.Now.Year);
+//Console.WriteLine(DateTime.Now.Kind);
+
+
+//Console.WriteLine(DateTime.Now.ToString());
+
+
+//DateTime dateTime = new DateTime(2012, 10, 21, 15,23,38);
+//DateTime dateTime_2 = new DateTime(2010, 8, 15, 11,10,25);
+
+//Console.WriteLine(dateTime.AddDays(5));
+//var time = dateTime - dateTime_2;
+//Console.WriteLine(time.TotalSeconds);
+//Console.WriteLine(time.TotalSeconds);
+
+// DATE FORMAT  =>  
+//Console.WriteLine(DateTime.Now.ToString());
+//Console.WriteLine(DateTime.Now.ToString("MM/dd/yyyy"));
+//Console.WriteLine(DateTime.Now.ToString("MM.dd.yyyy"));
+//Console.WriteLine(DateTime.Now.ToString("dd.yyyy.MM"));
+//Console.WriteLine(DateTime.Now.ToString("dddd, dd MMMM yyyy"));
+//Console.WriteLine(DateTime.Now.ToString("MMMM, dd MMMM yyyy"));
+
+//// ------------------------------------------------------------------------
+//// Random CLass
+//Console.WriteLine(Random.Shared.Next());
+//Console.WriteLine(Random.Shared.Next(50));
+//Console.WriteLine(Random.Shared.Next(-50, 50));
+
+//Random random = new Random();
+
+//Console.WriteLine(random.NextDouble());
+//Console.WriteLine(random.NextSingle());
+//Console.WriteLine(random.NextInt64(15252425, 36252145263));
+
+
+
+

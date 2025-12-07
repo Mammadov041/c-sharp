@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "class and struct/1.0.0": {
+        "dependencies": {
+          "myLiblary": "1.0.0"
+        },
+        "runtime": {
+          "class and struct.dll": {}
+        }
+      },
+      "myLiblary/1.0.0": {
+        "runtime": {
+          "myLiblary.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "class and struct/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "myLiblary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

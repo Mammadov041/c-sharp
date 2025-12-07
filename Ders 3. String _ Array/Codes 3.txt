@@ -1,0 +1,106 @@
+
+// string => reference type-dir. ozunu Value type- kimi aparir.
+
+
+////string name = "Step";
+//string name = new string("Step");
+
+//string name_2 = name;
+
+//name = "Kamal";
+//Console.WriteLine(name_2);
+
+
+
+
+//string name = "Penahli";
+//string name_2 = "Penahli";
+
+
+//Console.WriteLine(name.GetHashCode());
+//Console.WriteLine(name_2.GetHashCode());
+
+//name_2 = "Alizade";
+
+//Console.WriteLine();
+//Console.WriteLine();
+
+//Console.WriteLine(name.GetHashCode());
+//Console.WriteLine(name_2.GetHashCode());
+
+
+
+
+// String 2 yere bolunur (Mutable and InMutable)
+// Mutable   =>  StringBuilder
+// InMutable =>  string
+
+
+// stringin butun methodlari copy uzerinde ishleyir. ve bize string return edirler
+
+
+//string name = "Ali";
+//name = name.ToLower();
+
+
+//// Muqayise zamani  deyerler muqayise edilir
+//string name = "cavid";
+//string name_2 = "cavid";
+
+//if (name == name_2)
+//{
+//    Console.WriteLine("Salam");
+//}
+
+
+//// Methods
+
+//string name = "Penahli";
+
+//Console.WriteLine(name.ToLower());
+//Console.WriteLine(name.ToUpper());
+//Console.WriteLine(name.ToLowerInvariant());
+//Console.WriteLine(name.ToUpperInvariant());
+//Console.WriteLine(name.EndsWith("li"));
+//Console.WriteLine(name.StartsWith("Pene"));
+//Console.WriteLine(name.Length);
+
+//Console.WriteLine(name.IndexOfAny(new char[] { 'q','w','a','l'}));
+
+//Console.WriteLine(name.CompareTo("Cavid")); // -1,  0,  1
+//Console.WriteLine(name.Contains("nah"));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

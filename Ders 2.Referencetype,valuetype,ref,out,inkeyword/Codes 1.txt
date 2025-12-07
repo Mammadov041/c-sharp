@@ -1,0 +1,188 @@
+using System;
+
+
+namespace ConsoleApp1
+{
+    class Some
+    {
+        public int num { get; set; }
+    }
+    internal class Program
+    {
+        static void Main()
+        {
+            // Data Types
+            // 1. Value Types       => Dataya gore ishleyirler. Stack uzerinde saxlanilirlar.
+            // 2. Reference types   => Reference(address) gore ishleyirler ve heap-de saxalnilirlar
+
+
+            // struct(inheritance-de ishtirak etmir),  enum, nullabe => Value type
+            // class, interface, delegate  => reference type
+
+
+
+            // 1. Value Types  
+            //int a = 10;
+            //int b = a;
+
+            //a++;
+            //Console.WriteLine(b);
+
+
+
+            //// 2. Reference types
+            //Some some = new Some();
+            //some.num = 15;
+
+            //Some some_1 = some;
+            //some_1.num = 150;
+
+            //Console.WriteLine(some.num);
+            // ---------------------------------------------------------------------------------------------------------
+            //// nullabe types
+
+            //// value types => default olaraq null ola bilmirler
+            //int? num = null;
+
+            //// reference type-lar default olaraq null ola bilir
+
+            //Some? some = null;
+
+            // -------------------------------------------------------------------------------------------------------
+            //// Default deyer
+
+            //// Butun Value Type-larda Default deyer 0 -dir
+            //// Reference -typlarda default deyer null -dur
+
+            //int num = default;
+            //string name = default;  
+            //Some some = default;
+            //double num_1 = default;
+
+            //Console.WriteLine(num);
+            //Console.WriteLine(name);
+            //Console.WriteLine(some);
+            //Console.WriteLine(num_1);
+            // --------------------------------------------------------------------------------------------------------
+
+
+            //// Checked => Run time zamani Type safe qaydalarina riayet edilib edilmemesini yoxlayir
+
+            ////int num = int.MaxValue + 1; // compiler error
+
+            //checked
+            //{
+            //    int num = 2147483647;
+            //    Console.WriteLine(num + 1);
+            //}
+
+            // ----------------------------------------------------------------------------------------------------------
+            // Type convertion (casting)
+            // 1. Explicite (Askar)
+            // 2. Implicite (Q/ Askar)
+
+
+
+            // 1. Explicite (Askar)
+
+            // Pars  => Type-cast ede bilirse edir ve deyeri return edir. Ede bilmedikde error verir
+            //int num = int.Parse("123");
+            //int num = int.Parse("123a");  //  error
+
+
+
+            //// TryPars  => Eyer convert prosesi ugurludursa ifade True return edir. ve verilmish deishene Deyr menimsedilir
+
+            //int num;
+            //bool netice = int.TryParse("12s3", out num);
+            //Console.WriteLine(netice);
+            //Console.WriteLine(num);
+
+
+
+            // Console.WriteLine((int)15.365);
+            // Console.WriteLine((float)15.365);
+            // Console.WriteLine((double)15);
+
+
+
+            //// Convert => class-dir
+
+            //string symbols = "1253.65";
+            ////Convert.ToInt64(symbols);
+            ////Convert.ToInt32(symbols);
+            //Convert.ToDouble(symbols);
+
+
+
+
+            // 2. Implicite (Q/ Askar)  => Ancaq UpCasting zamani ola biler
+
+            //double num = 19;
+            //int num_1 = 15.35; // error
+            // -------------------------------------------------------------------------------------------------------------------
+            //// Anonym Type
+            //// 1. var        => Compiler time, Strongly type nlayishi sona kimi qorunur
+            //// 2. dynamic    => Run time, Run time zamani deishenin type-i deishe biler
+
+            //var num = 10;
+            //var name = "Cavid";
+
+
+
+
+            //dynamic name_1 = "Cavid";
+            //Console.WriteLine(name_1.ToLower());
+            //name_1 = 15;
+            //Console.WriteLine(name_1);
+
+            // ---------------------------------------------------------------------------------------------------------
+            // Klaviaturadan datanin daxil edilmesi.
+
+            //// Console.Read
+            //Console.Write("Duymeye basin: ");
+            //int num = Console.Read();
+            //Console.WriteLine();
+            //Console.WriteLine();
+            //Console.WriteLine();
+            //Console.WriteLine(num);
+            //Console.WriteLine(Convert.ToChar(num));
+
+
+
+            // Console.ReadLine  => daxil edilmish deyeri bize string olaraq verir
+            //Console.Write("Adinizi daxil edin: ");
+            //string name = Console.ReadLine();
+
+            //Console.WriteLine(name);
+
+
+
+
+            //// Console.ReadKey
+            //Console.Write("Duymeye basin: ");
+            //var resualt = Console.ReadKey();
+            //Console.WriteLine();
+            //Console.WriteLine();
+            //Console.WriteLine();
+            //Console.WriteLine();
+
+            //Console.WriteLine(resualt.Key);
+
+
+            //dynamic temp;
+            //while (true)
+            //{
+            //    temp  = Console.ReadKey();
+
+            //    if (temp.Key == ConsoleKey.Enter)
+            //        Console.WriteLine("Hakuna Matata");
+            //    else if (temp.Key == ConsoleKey.Escape)
+            //        break;
+            //}
+
+
+
+        }
+    }
+}

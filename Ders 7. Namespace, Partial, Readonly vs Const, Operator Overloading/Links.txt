@@ -1,0 +1,33 @@
+Namespaces
+
+https://www.programiz.com/csharp-programming/namespaces#:~:text=Namespaces%20are%20used%20in%20C%23,Namespaces%20(Nested%20Namespace)
+https://www.c-sharpcorner.com/article/working-with-namespaces-in-C-Sharp/
+
+
+
+
+
+Partial Class and Partial Method
+
+https://www.programiz.com/csharp-programming/partial-class-and-methods
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/partial-classes-and-methods
+https://www.geeksforgeeks.org/partial-classes-in-c-sharp/
+https://www.tutorialsteacher.com/csharp/csharp-partial-class
+https://www.c-sharpcorner.com/UploadFile/3d39b4/partial-classes-in-C-Sharp-with-real-example/
+
+
+
+
+
+Readonly vs Const
+
+https://www.geeksforgeeks.org/difference-between-readonly-and-const-keyword-in-c-sharp/#:~:text=ReadOnly%20Vs%20Const%20Keyword&text=ReadOnly%20is%20a%20runtime%20constant,field%20can%20not%20be%20changed.
+
+
+
+Operator overloading
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading
+https://www.tutorialspoint.com/csharp/csharp_operator_overloading.htm
+https://www.geeksforgeeks.org/c-sharp-operator-overloading/
+https://www.c-sharpcorner.com/article/operator-overloading-in-C-Sharp2/
+https://www.javatpoint.com/c-sharp-operator-overloading

@@ -1,0 +1,15 @@
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\bin\Debug\net6.0\Anonym.exe
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\bin\Debug\net6.0\Anonym.deps.json
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\bin\Debug\net6.0\Anonym.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\bin\Debug\net6.0\Anonym.dll
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\bin\Debug\net6.0\Anonym.pdb
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.dll
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\refint\Anonym.dll
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.pdb
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\Anonym.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Anonym\obj\Debug\net6.0\ref\Anonym.dll

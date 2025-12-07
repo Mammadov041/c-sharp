@@ -1,0 +1,12 @@
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\bin\Debug\net6.0\myLiblary.deps.json
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\bin\Debug\net6.0\myLiblary.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\bin\Debug\net6.0\myLiblary.pdb
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\myLiblary.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\myLiblary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\myLiblary.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\myLiblary.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\myLiblary.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\myLiblary.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\refint\myLiblary.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\myLiblary.pdb
+C:\Users\atamoghlanov_j\source\repos\class and struct\myLiblary\obj\Debug\net6.0\ref\myLiblary.dll

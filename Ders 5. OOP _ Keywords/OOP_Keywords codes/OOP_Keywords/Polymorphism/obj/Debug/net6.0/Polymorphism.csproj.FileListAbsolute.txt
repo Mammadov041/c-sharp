@@ -1,0 +1,29 @@
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.exe
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.deps.json
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.dll
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.pdb
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.dll
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\refint\Polymorphism.dll
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.pdb
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\OOP_Keywords\Polymorphism\obj\Debug\net6.0\ref\Polymorphism.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.exe
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.deps.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.runtimeconfig.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\bin\Debug\net6.0\Polymorphism.pdb
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\refint\Polymorphism.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.pdb
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\Polymorphism.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\ITStep Drive\Javid Drive\FBAS_3_22_5_az - 15.00\3. C#\Ders 5. OOP _ Keywords\OOP_Keywords codes\OOP_Keywords\Polymorphism\obj\Debug\net6.0\ref\Polymorphism.dll

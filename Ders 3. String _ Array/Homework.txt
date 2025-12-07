@@ -1,0 +1,38 @@
+Oxumali oldugunuz materiallar:
+https://www.c-sharpcorner.com/UploadFile/ff0d0f/string-in-C-Sharp-net/
+https://www.c-sharpcorner.com/article/working-with-arrays-in-C-Sharp/
+https://www.dotnetperls.com/substring
+https://www.c-sharpcorner.com/article/working-with-arrays-in-C-Sharp/
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/#:~:text=A%20string%20is%20an%20object,null%20characters%20(%27%5C0%27).
+
+Task:
+
+Konsolda 10 sualdan ibaret imtahan yazmaginiz teleb olunur. 
+1.  Proqramda statik olaraq 10 sual ve her sualin 3 cavabi olacaq. 
+2.  Her defe proqrami basladan zaman variantlarda olan cavablar random deyismelidir. Meselen:
+	Proqrami 1-ci defe isedusen zaman sualin cavabi 
+	a) Baki
+	b) Gence
+	c) Naxcivan
+	Proqrami 2-ci defe isedusen zaman sualin cavabi
+	a) Gence
+	b) Naxcivan
+	c) Baki
+	Proqram bu qaydada her defe cavablari qarisdirmalidir.
+3.  Butun suallar ilk defeden acilmir bir suala cavab verennen sonra o biri sual acilir.
+4.  Istifadeci suala cavab vermek ucun sadece varianti secmelidir(Sualin cavabini konsolda yazmamalidir).
+5.  Duzgun cavab verilende hemen sual yasil rengde olsun, sehv cavabda qirmizi rengde.
+6.  Her duzgun suala gore user 10 xal qazanir her verdiyi cavaba gore 10 xal cixilir. Xal eger menfi olursa o zaman 0 xal gostersin yeni menfi xal olmasin. Proqramin sonunda yazilsin ki, imtahan bitmisdir siz filan qeder xal toplamisiniz. 
+7.  Proqrami yazmaq ucun siz sadece funksiya, ve arraydan istifade elemelisiniz.
+ List ve ozunuzden class yaradib istifade elemek olmaz.
+Note: 
+	Random reqem istifade elemek ucun:
+	Random rand = new Random();
+	int number = rand.Next(0,99); // hansi araliqda random reqem vermesinizi istiyirsinize 0 99 u istediyiniz araliqla deyisin.
+	Konsoldaki yazilarin rengini nece deyiseceyinizi bu linkden baxib oyrene bilersiniz:
+	
+
+Ugurlar.
+
+ 
+				

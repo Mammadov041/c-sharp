@@ -1,0 +1,30 @@
+
+/*
+    *** Regex | ildasm ***
+*/
+
+
+//using System.Text.RegularExpressions;
+
+//string text = "ASDas#d";
+
+////string pattern = @"(^\+994) - (055|050|070|077|010|099) - \d{3} - \d{2} - \d{2}$";
+////string pattern = @"(^\+994) \((055|050|070|077|010|099)\)\s(\d{3})\s(\d{2})\s(\d{2})";
+//string pattern = @"^(?=.*[a-z])(?=.*[A-Z])(?=.*\W).+$";
+//Regex regex = new(pattern);
+
+//Console.WriteLine(regex.IsMatch(text));
+
+
+////  password regex. minimum 1 kicik herf, minimum bir boyuk herf,
+////  minimum bir reqem, minimum bir symbol olduqunu yoxlayan regex
+
+
+// LOG  =>   
+
+
+
+
+
+
+

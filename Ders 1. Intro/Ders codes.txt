@@ -1,0 +1,69 @@
+using System;
+
+namespace FirstProject
+{
+
+
+    internal class Program
+    {
+        static void Main()
+        {
+            //Console.Write("Salam");
+            //Console.WriteLine("Hakuna Matata");
+            //Console.Write("Salam");
+
+
+
+            // Verbatim => @ => Muilti line string => Daxilinde escape sequence olmaz
+            //Console.WriteLine(@"Hakuna \n Matata");
+
+
+
+
+            //string name = "Cavid";
+            //int age = 25;
+
+            //// Interpolation  $ => string format
+            //Console.WriteLine($"Salam Menim Adim {name} ve menim yashim {age}");
+
+
+            //Console.WriteLine($@"meni adim {name}
+            //                 Men 
+            //                 Step de oxuyuram
+            //                ");
+
+            // ---------------------------------------------------------------------
+            // Console.Title = "Huseyn";
+            // Console.BackgroundColor = ConsoleColor.Red;
+            // Console.BackgroundColor = ConsoleColor.Gray;
+            // Console.ForegroundColor = ConsoleColor.Blue;
+
+
+            // ---------------------------------------------------------------------------------
+            //// Enviorment
+
+            //Console.WriteLine($"C:\\Users\\{Environment.UserName}\\Desktop\\Screenshot (1).png");
+
+
+            //Console.WriteLine(Environment.CurrentDirectory);
+            //Console.WriteLine(Environment.UserDomainName);
+            //Console.WriteLine(Environment.UserName);
+            //Console.WriteLine(Environment.MachineName);
+
+
+            // Date Time
+            Console.WriteLine(DateTime.Now);
+            Console.WriteLine(DateTime.Now.Day);
+            Console.WriteLine(DateTime.Now.Month);
+            Console.WriteLine(DateTime.Now.Year);
+            Console.WriteLine(DateTime.Now.Hour);
+            Console.WriteLine(DateTime.Now.Minute);
+            Console.WriteLine(DateTime.Now.Second);
+
+            Console.WriteLine(DayOfWeek.Friday);
+
+
+
+        }
+    }
+}

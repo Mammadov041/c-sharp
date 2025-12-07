@@ -1,0 +1,61 @@
+using System;
+using System.Threading;
+
+namespace ConsoleApp1
+{
+
+    class Program
+    {
+
+
+
+        static void Main()
+        {
+            ////// discard
+            //int num;
+            //_ = int.TryParse("123", out num);
+
+
+            //if (int.TryParse("123", out _) == true)
+            //{
+
+            //}
+
+
+
+            //// is , is not,  => deishenin type-inin yoxlanmasi ucundur
+
+            //dynamic num = 15.35;
+
+            //if (num is double)
+            //{
+            //    Console.WriteLine("Hakunaaaa");
+            //}
+
+
+            //if (num is not int)
+            //{
+
+            //}
+
+            // --------------------------------------------------------------------------------------------------
+            // nullable  operator (?)
+            string name = "Cavid"; // Deyerli deishen
+            string? name_1 = null; // Deyersiz null deishen
+            string name_2;   // Empty Bosh
+            
+
+            Console.WriteLine(name.ToLower());
+            //Console.WriteLine(name_2.ToLower()); // Compiler error. Bosh deishen uzerinden Methodlar istifade edile bilmez
+
+            //if (name_1 != null)
+            //    Console.WriteLine(name_1.ToLower());
+
+
+            Console.WriteLine(name_1?.ToLower());
+
+            Console.WriteLine("END");
+
+        }
+    }
+}

@@ -1,0 +1,18 @@
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\bin\Debug\net6.0\class and struct.exe
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\bin\Debug\net6.0\class and struct.deps.json
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\bin\Debug\net6.0\class and struct.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\bin\Debug\net6.0\class and struct.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\bin\Debug\net6.0\class and struct.pdb
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\refint\class and struct.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.pdb
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\ref\class and struct.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\bin\Debug\net6.0\myLiblary.dll
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\bin\Debug\net6.0\myLiblary.pdb
+C:\Users\atamoghlanov_j\source\repos\class and struct\class and struct\obj\Debug\net6.0\class and struct.csproj.CopyComplete

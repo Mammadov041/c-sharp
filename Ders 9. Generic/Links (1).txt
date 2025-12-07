@@ -1,0 +1,3 @@
+https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?redirectedfrom=MSDN&view=net-5.0
+https://docs.microsoft.com/en-us/dotnet/standard/collections/
+https://www.c-sharpcorner.com/UploadFile/736bf5/collection-in-C-Sharp/

@@ -1,0 +1,11 @@
+Boxing-Unboxing:
+https://www.c-sharpcorner.com/article/boxing-and-unboxing-in-C-Sharp/#:~:text=Boxing%20and%20unboxing%20in%20C%23%20allows%20developers%20to%20convert%20.,a%20%22unified%20type%20system%22.
+
+
+Linq methods
+https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.aggregate?view=net-5.0
+
+
+Event
+https://www.tutorialsteacher.com/csharp/csharp-event
+https://www.c-sharpcorner.com/UploadFile/1c8574/events-in-C-Sharp/

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "vwYjbR7QYXXLPk5gfUPFOE9JXk5e0bhqdScmj0keeXYFXoKFhRn8Tks2QldH+hyKaRVX05Z9s1ePr64ExCWS2g==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asus\\OneDrive\\Рабочий стол\\IT STEP\\ITStep Drive\\Javid Drive\\FBAS_3_22_5_az - 15.00\\3. C#\\Ders 5. OOP _ Keywords\\OOP_Keywords codes\\OOP_Keywords\\Inheritence\\Inheritence.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.26\\microsoft.windowsdesktop.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.26\\microsoft.netcore.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.26\\microsoft.aspnetcore.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.26\\microsoft.netcore.app.host.win-x64.6.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}

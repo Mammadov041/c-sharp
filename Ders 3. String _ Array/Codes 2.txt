@@ -1,0 +1,163 @@
+
+// Array
+
+//int[] arr = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };  // stack
+//int[] arr_2 = new int[] { 1, 2, 3 }; // heap-de
+
+
+//string[] names = new string[] { "Amin", "Seid", "Kenan", "Reshad", "Alizade", "Penahli", "Cavid", "sevgi", "Ruslan" };
+
+
+//  for (int i = 0; i < names.Length; i++)
+//     Console.WriteLine(names[i]);
+
+
+//foreach (var name in names)
+//    Console.WriteLine(name);
+
+
+//// access
+//Console.WriteLine(arr[0]);
+//Console.WriteLine(names[5]);
+//names[3] = "Cavid";
+
+
+//Array.Clear(arr);
+//Array.Clear(arr, 3, 5);
+
+
+//Array.Sort(names);
+//Array.Sort(names, 3, 4);
+//foreach (var i in names)
+//    Console.WriteLine(i);
+
+
+
+//Console.WriteLine(Array.IndexOf(names, "Ahgfmin"));
+//Console.WriteLine(Array.LastIndexOf(names, "Amin"));
+
+//Array.Sort(arr);
+//Array.Reverse(arr);
+
+//Array.Resize(ref arr, 50);
+
+//foreach (int i in arr)
+//    Console.WriteLine(i);
+
+
+// -----------------------------------------------------------------------------------------------
+// MultiDimentional Array
+// 1. Rectangle Array
+// 2. Jagger Array
+
+
+
+// 1. Rectangle Array  =>  Daxildeki btuun array-larde Column yeni element sayi eyni olmalidir
+
+
+//int[,] arr = {
+//    {1,2,3,-4,55 },
+//    { 1,2,3,4,5},
+//    { 1,2,3,4,5},
+//    { 1,2,3,4,5}
+//};
+
+//int[,] arr_2 = new int[,]
+//{
+//    {1,2,3,-4,55 },
+//    { 1,2,3,4,5},
+//    { 1,2,3,4,5},
+//    { 1,2,3,4,5}
+//};
+
+// access
+
+//Console.WriteLine(arr[0, 1]);
+//Console.WriteLine(arr[0, 3]);
+//Console.WriteLine(arr.Length);
+
+
+//for (int i = 0; i < 4; i++)
+//{
+//    for (int j = 0; j < 5; j++)
+//    {
+//        Console.Write($"{arr[i, j]} ");
+//    }
+//    Console.WriteLine();
+//}
+
+
+//foreach (int i in arr)
+//    Console.WriteLine(i);
+
+
+
+// 2. Jagger Array
+
+//int[][] arr = new int[5][]
+//{
+//    new int[] { 1, 2, 3, 4, 5, 6, 7, 8 },
+//    new int[] { 1, 2, 3, 4, 5, 6, },
+//    new int[] { 1, 2, },
+//    new int[] { 1, 2, 3, 4, 5, 6, 7, 8 },
+//    new int[] { 1, 2, 3, 4, },
+
+//};
+
+using System.Collections.Specialized;
+
+int[][] arr = new int[5][];
+
+arr[0] = new int[] { 1, 2, 3, 4, 5, 6, 7, 8 };
+arr[1] = new int[] { 1, 2, 3, 4, 5, 6, };
+arr[2] = new int[] { 1, 2, };
+arr[3] = new int[] { 1, 2, 3, 4, 5, 6, 7, 8 };
+arr[4] = new int[] { 1, 2, 3, 4, };
+
+
+//for (int i = 0; i < arr.Length; i++)
+//{
+//    for (int j = 0; j < arr[i].Length; j++)
+//    {
+//        Console.Write($"{arr[i][j]} ");
+//    }
+//    Console.WriteLine();
+//}
+
+
+//foreach (int[] item in arr)
+//{
+//    foreach (int x in item)
+//    {
+//        Console.Write($"{x} ");
+//    }
+//    Console.WriteLine();
+//}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

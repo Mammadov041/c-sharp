@@ -1,0 +1,252 @@
+/*
+ *** STREAM ***
+ Axin demek idi. (data axini)
+ 
+    using keyword
+ 
+// --- Stream ---
+
+// Stream
+// FileStream
+// MemoryStream
+// NetworkStream
+// UnmanagedMemoryStream
+// PipeStream
+// CryptoStream
+// BufferedStream
+
+
+
+// --- Helper classes or Adapters ---
+
+// TextWriter, TextReader
+// StreamWriter, StreamReader
+// BinaryWriter, BinaryReader
+// XmlWriter, XmlReader
+
+
+
+// --- Compression ---
+// GZipStream
+// DeflateStream
+
+
+
+// --- File, Directory, Path ---
+
+// File
+// FileInfo
+// Directory
+// DirectoryInfo
+// Path
+*/
+
+
+//FileStream stream = new FileStream("C:\\Users\\atamoghlanov_j\\Desktop\\Arasdirin C#.txt", FileMode.Open, FileAccess.Write);
+//FileStream stream = new FileStream(@"C:\Users\atamoghlanov_j\Desktop\Arasdirin C#.txt", FileMode.Open, FileAccess.Write);
+//FileStream stream = new FileStream("C:/Users/atamoghlanov_j/Desktop/Arasdirin C#.txt", FileMode.Open, FileAccess.Write);
+
+//FileStream stream = new FileStream("Step/Arasdirin C#.txt", FileMode.Create, FileAccess.Write);
+//FileStream stream = new FileStream("..\\..\\..\\MyAllFiels\\Arasdirin C#.txt", FileMode.Create, FileAccess.Write);
+
+
+
+//using System.Text;
+
+//FileStream stream = new FileStream("C:\\Users\\atamoghlanov_j\\Desktop\\Arasdirin C#.txt", FileMode.Open, FileAccess.Write);
+
+//string text = "Men Step It Academy -de Oxuyuram";
+
+//var buffer = Encoding.Default.GetBytes(text);
+//stream.Write(buffer, 0, buffer.Length);
+
+////stream.Flush(); // save edir
+////stream.Close(); // file baglamaq ucundur
+
+//stream.Dispose(); // 
+
+
+// using  =>  aftomatiq dispose cagirir
+
+using STREAM_LESSON;
+using System.Text;
+using System.Xml;
+
+//using (FileStream stream = new FileStream("C:\\Users\\atamoghlanov_j\\Desktop\\Arasdirin C#.txt", FileMode.Open, FileAccess.Write))
+//{
+//    string text = "Men Step It Academy -de Oxuyuram";
+
+//    var buffer = Encoding.Default.GetBytes(text);
+//    stream.Write(buffer, 0, buffer.Length);
+//}
+
+
+
+//// new version
+//using FileStream stream = new FileStream("C:\\Users\\atamoghlanov_j\\Desktop\\Arasdirin C#.txt", FileMode.Open, FileAccess.Read);
+
+//byte[] buffer = new byte[stream.Length];
+//stream.Read(buffer, 0, buffer.Length);
+
+//string text = Encoding.Default.GetString(buffer);
+//Console.WriteLine(text);
+
+
+
+// Adapter (Streamreader)
+// new version
+//using FileStream stream = new FileStream("C:\\Users\\atamoghlanov_j\\Desktop\\Arasdirin C#.txt", FileMode.Open, FileAccess.Read);
+//using StreamReader reader = new StreamReader("C:\\Users\\atamoghlanov_j\\Desktop\\Arasdirin C#.txt");
+//using StreamReader reader = new StreamReader(stream);
+
+
+//Console.WriteLine(reader.ReadToEnd());
+//Console.WriteLine((char)reader.Read()); // byte byte oxumaq ucundur
+
+
+//while(!reader.EndOfStream)
+//{
+//    Console.Write((char)reader.Read());
+//}
+
+
+//Console.WriteLine(reader.ReadLine());
+//Console.WriteLine(reader.ReadLine());
+// -------------------------------------------------------------------------------------
+//using var writer = new StreamWriter("C:\\Users\\atamoghlanov_j\\Desktop\\Arasdirin C#.txt");
+
+//writer.Write("Salam");
+//writer.WriteLine("HAHAHAHAHAHAHA");
+
+
+
+// example
+//List<Book> books = new()
+//{
+//new(11, "Sema", "Yarali eller", "Dram"),
+//new(21, "Kemal", "C#", "Dram"),
+//new(13, "Qulu", "ucmayan Quslar", "Dram"),
+//new(7, "Aga", "Ucan Quslar", "Dram"),
+//new(3, "Eli", "Qemginlikle", "Dram"),
+//};
+
+
+//using var writer = new StreamWriter("../../../Books.txt");
+
+
+//foreach (var book in books)
+//    writer.WriteLine($"{book.Id}-{book.Author}-{book.Title}-{book.Genre}");
+
+
+
+
+//using var reader = new StreamReader("../../../Books.txt");
+
+////Console.WriteLine(reader.ReadToEnd());
+//List<Book> books = new();
+//while(!reader.EndOfStream)
+//{
+//    string text = reader.ReadLine();
+//    var list = text.Split("-");
+//    Book book = new Book(Convert.ToInt32(list[0]), list[1], list[2], list[3]);
+//    books.Add(book);
+//}
+
+
+//foreach(Book book in books)
+//    Console.WriteLine(book);
+// -------------------------------------------------------------------------------------------------------------------
+// -------------------------------------------------------------------------------------------------------------------
+
+//using FileStream imageStream = new FileStream($@"{Environment.GetFolderPath(Environment.SpecialFolder.Desktop)}/DOQoN.png", FileMode.Open, FileAccess.Read);
+
+//using FileStream copyImage = new FileStream($@"{Environment.GetFolderPath(Environment.SpecialFolder.Desktop)}/Step/DOQoN (copy).png", FileMode.Create, FileAccess.Write);
+
+//byte[] buffer = new byte[10];
+
+//int canRead;
+
+//do
+//{
+//    canRead = imageStream.Read(buffer, 0, buffer.Length);
+//    copyImage.Write(buffer, 0, buffer.Length);
+//}while (canRead > 0);
+
+
+// -------------------------------------------------------------------------------------------------
+// file
+//File.Delete($@"{Environment.GetFolderPath(Environment.SpecialFolder.Desktop)}/DOQoN.png");
+//File.WriteAllText(@"..\..\..\Books.txt", "hakuna Matata");
+//File.WriteAllLines(@"..\..\..\Books.txt",new string[] {"Hesen", "Huseyn" } );
+
+//Console.WriteLine(File.ReadAllText(@"..\..\..\Books.txt"));
+//Console.WriteLine(File.Exists(@"..\..\..\Books.txt"));
+
+
+
+
+//FileInfo info = new FileInfo(@"..\..\..\Books.txt");
+//Console.WriteLine(info.Extension);
+//Console.WriteLine(info.Name);
+//Console.WriteLine(info.FullName);
+//Console.WriteLine(info.CreationTime);
+//Console.WriteLine(info.CreationTimeUtc);
+//Console.WriteLine(info.LastAccessTime);
+//Console.WriteLine(info.LastWriteTime);
+
+
+
+
+//// directory
+////Directory.Delete("C:\\Users\\atamoghlanov_j\\Desktop\\Step");
+
+//Directory.CreateDirectory("C:\\Users\\atamoghlanov_j\\Desktop\\Step");
+//Console.WriteLine(Directory.Exists("C:\\Users\\atamoghlanov_j\\Desktop\\Step")) ;
+
+////var files = Directory.GetFiles("C:\\Users\\atamoghlanov_j\\Desktop");
+
+////foreach (var file in files)
+////    Console.WriteLine(file);
+
+
+////var dirs = Directory.GetDirectories("C:\\Users\\atamoghlanov_j\\Desktop");
+
+////foreach (var dir in dirs)
+////    Console.WriteLine(dir);
+
+//Console.WriteLine(Directory.GetCurrentDirectory());
+//Directory.SetCurrentDirectory("..\\..\\..\\");
+
+
+
+
+
+//DirectoryInfo info = new DirectoryInfo("C:\\Users\\atamoghlanov_j\\Desktop");
+//////info.Create();
+////var lis = info.GetDirectories();
+
+////foreach (var li in lis)
+////    Console.WriteLine(li.Name);
+
+
+// -------------------------------------------------------
+
+string extension = ".txt";
+string fileName = "Step";
+
+string fullName = fileName + extension;
+
+Console.WriteLine(Path.PathSeparator);
+Console.WriteLine(Path.VolumeSeparatorChar);
+Console.WriteLine(Path.DirectorySeparatorChar);
+Console.WriteLine(Path.AltDirectorySeparatorChar);
+
+Console.WriteLine(Path.ChangeExtension(fullName, ".png")) ;
+
+Console.WriteLine(Path.Combine("Step\\Cavid", fullName)) ;
+
+
+
+
+
+

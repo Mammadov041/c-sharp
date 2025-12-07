@@ -1,0 +1,6 @@
+String ve Array classlarinin Butun methodlarini
+Esaslari  oyrenin
+
+
+
+Random Class-ini arasdirin

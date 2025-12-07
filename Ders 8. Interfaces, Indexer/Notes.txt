@@ -1,0 +1,105 @@
+Interfaces
+
+
+***** Interfaces are a reference type.
+
+// Interface (can do)
+// Inheritance (is a)
+// Association  (has a, part of)
+
+
+In C#, an interface is similar to abstract class. However, 
+		unlike abstract classes, all methods of an interface are fully abstract (method without body).
+
+
+Note: Interface methods are public and abstract by default. 
+		You cannot explicitly use public and abstract keywords for an interface method.
+
+Note: An interface can contain declarations of methods, properties, indexers, and events. 
+		However, it cannot contain fields, auto-implemented properties
+
+
+Note: By convention, interface starts with I so that we can identify it just by seeing its name.
+		
+
+Note: That you do not have to use the override keyword when implementing an interface.
+
+
+Note: Like abstract classes, interfaces cannot be used to create objects
+
+
+Note: Interface methods do not have a body - the body is provided by the "implement" class
+
+Note: On implementation of an interface, you must override all of its methods
+
+Note: An interface cannot contain a constructor (as it cannot be used to create objects)
+
+
+Note: To implement multiple interfaces, separate them with a comma.
+
+
+
+Note: Explicit Implementation
+Note: A class or a struct can implement one or more interfaces implicitly or explicitly. 
+		Use public modifier when implementing interface implicitly, 
+		whereas don't use it in case of explicit implementation.
+		
+	
+	
+***** Interface Multiple Inheritance
+Note: An interface can inherit one or more interfaces.
+
+
+
+
+***** Implementing Interfaces
+***** We can implement interfaces in two ways:
+
+1) Implicit Implementation (default)
+2) Explicit Implementation
+
+
+
+
+***** Generic Interfaces
+
+
+***** Standard Interface (Next Lesson)
+
+
+
+
+Note: Beginning with C# 8.0, an interface member may declare a body. This is called a default implementation.
+
+
+
+
+***** In addition, beginning with C# 8.0, an interface may include:
+
+1) Constants
+2) Operators
+3) Static constructor.
+4) Nested types
+5) Static fields, methods, properties, indexers, and events
+
+
+
+***** Why And When To Use Interfaces?
+1) To achieve security - hide certain details and only show the important details of an object (interface).
+
+2) Interfaces are used to achieve multiple inheritance in C#
+		
+3) Similar to abstract classes, interfaces help us to achieve abstraction in C#.
+
+
+4) Interfaces provide specifications that a class (which implements it) must follow.
+
+
+5) Interfaces provide loose coupling
+		(having no or least effect on other parts of code when we change one part of a code).
+		
+		
+		
+		
+
+

@@ -1,0 +1,89 @@
+using System;
+using System.Threading;
+
+namespace ConsoleApp1
+{
+    // Class, Interface, delegate, struct, enum
+
+    class Some
+    {
+        public string name { get; set; }
+    }
+
+    class Program
+    {
+        static public void Change(int num) // Data Copy gelir (ByValue)
+        {
+            num = 1125;
+        }
+
+
+        static public void RefChange(ref int num) // Reference (original gelir)
+        {
+            num = 1125;
+        }
+
+
+        static public void OutChange(out int num) // Reference (original gelir)
+        {
+            // Out vasitesi ile gelen deishen mutleq ve mutleq assign edilmelidir
+            num = 1125;
+            Console.WriteLine(num);
+        }
+
+
+        static public void InChange(in int num) // ReadOnly => Anca sade formada istifade ede bilerik deishe bilmerik
+        {
+            Console.WriteLine(num);
+            Change(num);
+        }
+        // --------------------------------------------------------------------------------------------
+
+
+        static public void ChangeSome(Some some)  // Reference Copy gelir. (Address-deishe bilmez icindekiler deishe biler)
+        {
+            Console.WriteLine("In FUnction: "+some.GetHashCode());
+            some.name = "Ibrahim";
+
+         
+        }
+
+        static public void RefChangeSome(ref Some some)  // Reference Originali gelir
+        {
+            Console.WriteLine("In FUnction: " + some.GetHashCode());
+            some.name = "Ibrahim";
+            some = new Some();
+
+        }
+
+        static void Main()
+        {
+            //// ref, in, out,   
+
+
+            //int a = 10;
+
+            ////Change(a);
+            ////RefChange(ref a);
+            ////OutChange(out a);
+
+
+            //OutChange(out int c);
+            //Console.WriteLine(a);
+
+
+
+            Some some = new Some();
+            some.name = "Hesen";
+            //ChangeSome(some);
+            Console.WriteLine("out FUnction Before: " + some.GetHashCode());
+            RefChangeSome(ref some);
+            Console.WriteLine(some.name);
+            Console.WriteLine("out FUnction After: " + some.GetHashCode());
+
+
+
+
+        }
+    }
+}

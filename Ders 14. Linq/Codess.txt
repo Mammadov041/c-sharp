@@ -1,0 +1,207 @@
+/*
+    *** LINQ ***
+
+*/
+
+using Linq_Liblary;
+using System.Linq;
+
+
+List<string?>? names = new()
+{
+    "Vusal",
+    "Huseyn",
+    "Ruslan",
+    "Rovshen",
+    "Aliqessab",
+    "Senan",
+    "Cavid",
+    "Nazli",
+    "Zerife",
+    "Ali",
+    "Abdurhamid"
+};
+
+
+//bool removeElement(string str) => str.StartsWith("A");
+//names.RemoveAll(removeElement);
+
+
+////names.RemoveAll((str) => { return str.StartsWith("A"); });
+//names.RemoveAll(str => str.StartsWith("A"));
+
+//foreach (string str in names)
+//    Console.WriteLine(str);
+
+// --------------------------------- LINQ ----------------------------------
+// All  => verilish shert butun elementler terefinden odendikde True  return edir eks halda  False
+//var netice = names.All((str) => str.Length >= 6);
+//var netice = names.All((str) => {
+//    if (str.StartsWith("A") && str.Length > 3)
+//        return true;
+//    return false;
+
+//});
+//Console.WriteLine(netice);
+
+
+//// Any  => verilmish sherti odeyen en azi bir element varsa Umumi netice olaraq bize True verir.
+//var netice = names.Any((str) =>
+//{
+//    if (str.StartsWith("Al") && str.Length >= 3)
+//        return true;
+//    return false;
+//});
+
+//Console.WriteLine(netice);
+
+
+
+
+
+
+
+
+
+// First()  => verilmsh sherte uygun olan en birinci elementi verir. Tapmadiqda error verir
+////Console.WriteLine(names.First());
+
+//var netice = names.First((name) => name.EndsWith("n")) ;
+//Console.WriteLine(netice);
+
+
+
+//// FirstOrDefault()  => verilmsh sherte uygun olan en birinci elementi verir.
+////                      Default deyer verir
+
+//var netice = names.FirstOrDefault((name) => name.EndsWith("nnn"));
+//Console.WriteLine(netice);
+
+
+
+// Max and Min
+//Console.WriteLine(names.Max());
+//Console.WriteLine(names.Min());
+
+//var netice = names.Max((str) => {
+//    if (str.Length > 5)
+//        return str;
+//    return null;
+//});
+
+//Console.WriteLine(netice);
+
+
+
+// --------------------------------------------------------------------------------------------
+// IEnumerable  =>   Butun melumatlari Cekib Getirir Memory-ye. ve orda ceshidleyib ishleyir.                  
+// IQueryable   =>   Yazilmish  shert Data Base daxilinde analiz edilir ve ordan programa umumi netice qayidir.                   
+
+
+
+// --------------------------------------------------------------------------------------------
+
+//var newNames = names.Select((name) => name.Length>5) as List<string>;
+//var newNames = names.Select((name) => { 
+//    if(name.Length > 5)
+//        return name;
+//    return null;
+//}).ToList();
+
+
+//var newNames = names.Select((name) =>
+//{
+//    if (name?.Length > 5)
+//        return name;
+//    return null;
+//}).ToList().Where((str) =>
+//{
+//    if (str != null && str.StartsWith("R"))
+//        return true;
+//    return false;
+//});
+
+
+//foreach (var name in newNames)
+//    Console.WriteLine(name);
+
+//// ----------------------------------------------------------------------------------
+//// where  => verilihs sherti odeyen elementleri yei bir collection olaraq bize return edir
+//            // Filter etmek ucundur
+
+//var list = names.Where(x => x.Length > 5).ToList();
+
+//foreach (var name in list)
+//    Console.WriteLine(name);
+
+
+// Select
+
+//var neCollection = names.Select((name) => {
+//    return name.Length > 5;
+//});
+
+
+
+
+//var neCollection = names.Select((name) =>
+//{
+//    if (name.Length > 5)
+//        return name;
+//    return null;
+//}).ToList().Where(x => x != null).ToList();
+
+
+//foreach (var name in neCollection)
+//    Console.WriteLine(name);
+
+
+
+
+
+//names.Append
+//names.Average
+
+
+//names.Count
+
+
+//names.LastOrDefault();
+//names.Last
+
+
+
+//names.Single
+//names.SingleOrDefault
+
+//names.Reverse
+
+
+
+List<Student> students = new()
+{
+    new(){Id=1, Name="Nihad",    Surname="EMinov",    BirthDate=new(2004,9,9),  Score = 5},
+    new(){Id=2, Name="Senan",    Surname="Eliyev",    BirthDate=new(2000,8,10), Score = 7},
+    new(){Id=3, Name="Qezenfer", Surname="Humbetov",  BirthDate=new(1959,2,11), Score = 11},
+    new(){Id=4, Name="Ebulfez",  Surname="Agayev",    BirthDate=new(1999,5,12), Score = 1},
+    new(){Id=5, Name="Elovset",  Surname="Qezerxanli",BirthDate=new(2000, 1,1), Score = 12},
+    new(){Id=6, Name="Merac",    Surname="Omerov",    BirthDate=new(2000,4,10), Score = 11},
+    new(){Id=7, Name="Elikram",  Surname="Elikramli", BirthDate=new(2000,4,10), Score = 10},
+    new(){Id=8, Name="Elihumbet",Surname="Humbetov",  BirthDate=new(2000,3,12), Score = 9},
+    new(){Id=9, Name="Gulcohre", Surname="Zergerli",  BirthDate=new(2000, 7,3), Score = 2},
+    new(){Id=0, Name="Afdandil", Surname="Kamalli",   BirthDate=new(2000,8,10), Score = 8},
+};
+
+
+//var list = students.Where((st) => st.BirthDate.Year > 1998).ToList();
+
+//foreach (var item in list)
+//    Console.WriteLine(item);
+
+
+var netice = students.FirstOrDefault((st) => { 
+    if(st.Name.Length > 30 && st.BirthDate.Year > 2000)
+        return true;
+    return false;});
+
+Console.WriteLine(netice);

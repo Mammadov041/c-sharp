@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "I5Jm1nG1mgsXNFE7noFoDw5VUuxiwmzsueaS1KXjOtOO+vxGaPXO2IajsyKTq9B5hyHU82++eF94ZxKf9kkSYg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asus\\OneDrive\\Рабочий стол\\IT STEP\\ITStep Drive\\Javid Drive\\FBAS_3_22_5_az - 15.00\\3. C#\\Ders 4. Class _ Struct\\class and struct. Codes\\myLiblary\\myLiblary.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.26\\microsoft.windowsdesktop.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.26\\microsoft.netcore.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.26\\microsoft.aspnetcore.app.ref.6.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}

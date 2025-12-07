@@ -1,0 +1,19 @@
+// NOTES: Partial keyword
+
+// The partial modifier is not available on delegate or enumeration declarations.
+// Nested Partial class yazmaq olar. Outer ve Inner Partial olmalidir.
+// Partial eyni assembly ve ya eyni module-da olmalidir. (.exe ve ya .dll)(same namespace)
+
+
+
+
+// NOTES: Partial method
+
+// Partial methods must use the partial keyword and must return void.
+// Partial methods implicitly private.
+// Partial methods can have in or ref but not out parameters.
+// Partial methods cannot be virtual, override, sealed, new, or extern.
+// Partial method declarations must begin with the contextual keyword partial.
+// Partial method signatures in both parts of the partial type must match.
+// Partial methods can have static and unsafe modifiers.
+// Partial methods can be generic

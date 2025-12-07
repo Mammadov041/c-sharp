@@ -1,0 +1,15 @@
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\bin\Debug\net6.0\newLesson.exe
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\bin\Debug\net6.0\newLesson.deps.json
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\bin\Debug\net6.0\newLesson.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\bin\Debug\net6.0\newLesson.dll
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\bin\Debug\net6.0\newLesson.pdb
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.dll
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\refint\newLesson.dll
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.pdb
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\newLesson.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\newLesson\newLesson\obj\Debug\net6.0\ref\newLesson.dll

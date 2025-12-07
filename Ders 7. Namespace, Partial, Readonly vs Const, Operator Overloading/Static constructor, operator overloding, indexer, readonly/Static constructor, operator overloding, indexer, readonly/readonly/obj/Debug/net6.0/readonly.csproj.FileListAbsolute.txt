@@ -1,0 +1,15 @@
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\bin\Debug\net6.0\readonly.exe
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\bin\Debug\net6.0\readonly.deps.json
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\bin\Debug\net6.0\readonly.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\bin\Debug\net6.0\readonly.dll
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\bin\Debug\net6.0\readonly.pdb
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.dll
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\refint\readonly.dll
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.pdb
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\readonly.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\Static constructor, operator overloding, indexer, readonly\readonly\obj\Debug\net6.0\ref\readonly.dll

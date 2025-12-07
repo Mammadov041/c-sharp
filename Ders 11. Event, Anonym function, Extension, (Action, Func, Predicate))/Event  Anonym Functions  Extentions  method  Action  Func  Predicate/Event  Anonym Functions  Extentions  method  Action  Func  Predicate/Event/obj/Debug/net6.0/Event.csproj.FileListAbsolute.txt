@@ -1,0 +1,15 @@
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\bin\Debug\net6.0\Event.exe
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\bin\Debug\net6.0\Event.deps.json
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\bin\Debug\net6.0\Event.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\bin\Debug\net6.0\Event.dll
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\bin\Debug\net6.0\Event.pdb
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.dll
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\refint\Event.dll
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.pdb
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\Event.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\Event  Anonym Functions  Extentions  method  Action  Func  Predicate\Event\obj\Debug\net6.0\ref\Event.dll

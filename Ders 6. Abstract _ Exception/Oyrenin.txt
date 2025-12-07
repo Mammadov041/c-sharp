@@ -1,0 +1,3 @@
+Ders 7. Namespace, Partial, Readonly vs Const, Operator Overloading, Indexer
+
+List ve dictionary-ni ozunuz derinden oyrenin

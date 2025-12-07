@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "aVXkkNGokepPlBYJ7CtZu2mqTaUNfNgIQRHieaTZymhwt5mthutALpUVX6LJ+tOrCv2WwOUyjDgX/Haors1ImQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asus\\OneDrive\\Рабочий стол\\IT STEP\\ITStep Drive\\Javid Drive\\FBAS_3_22_5_az - 15.00\\3. C#\\Ders 5. OOP _ Keywords\\OOP_Keywords codes\\OOP_Keywords\\Polymorphism\\Polymorphism.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.26\\microsoft.windowsdesktop.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.26\\microsoft.netcore.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.26\\microsoft.aspnetcore.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.26\\microsoft.netcore.app.host.win-x64.6.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}

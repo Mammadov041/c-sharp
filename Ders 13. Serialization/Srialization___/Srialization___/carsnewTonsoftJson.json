@@ -1,0 +1,27 @@
+[
+  {
+    "il": 2015,
+    "Vendor": "Toyota",
+    "Make": "Prius"
+  },
+  {
+    "il": 2012,
+    "Vendor": "Mercedes",
+    "Make": "W210"
+  },
+  {
+    "il": 2013,
+    "Vendor": "Tesla",
+    "Make": "Model 3"
+  },
+  {
+    "il": 2020,
+    "Vendor": "Toyota",
+    "Make": "Prius C"
+  },
+  {
+    "il": 2015,
+    "Vendor": "Hyundai",
+    "Make": "Elantra"
+  }
+]

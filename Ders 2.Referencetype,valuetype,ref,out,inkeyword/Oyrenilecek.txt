@@ -1,0 +1,4 @@
+Reference type
+Operators
+String  Butun methodlarina baxin
+Array

@@ -1,0 +1,2 @@
+https://www.tutorialsteacher.com/csharp/csharp-stream-io
+https://o7planning.org/10535/csharp-binary-streams

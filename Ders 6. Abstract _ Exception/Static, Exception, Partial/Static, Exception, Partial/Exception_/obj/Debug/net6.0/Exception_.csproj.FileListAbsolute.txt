@@ -1,0 +1,15 @@
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\bin\Debug\net6.0\Exception_.exe
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\bin\Debug\net6.0\Exception_.deps.json
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\bin\Debug\net6.0\Exception_.runtimeconfig.json
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\bin\Debug\net6.0\Exception_.dll
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\bin\Debug\net6.0\Exception_.pdb
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.csproj.AssemblyReference.cache
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.AssemblyInfoInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.AssemblyInfo.cs
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.csproj.CoreCompileInputs.cache
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.dll
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\refint\Exception_.dll
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.pdb
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\Exception_.genruntimeconfig.cache
+C:\Users\atamoghlanov_j\source\repos\Static, Exception, Partial\Exception_\obj\Debug\net6.0\ref\Exception_.dll

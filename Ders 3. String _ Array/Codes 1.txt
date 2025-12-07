@@ -1,0 +1,85 @@
+
+// reference
+// Operator => asignment (??=)
+// Other Operators (*, &, ?, !, ??, sizeof, nameof, typeof)
+
+
+//// *, &
+//unsafe void Foo(int * n)
+//{
+//    int num = 190;
+//    int* ptr = &num;
+//}
+
+
+
+
+
+// ?? null coalescing operator 
+// ?  null condition operator 
+// !  null forgiveng operator (warning-i sondurur)
+
+
+
+
+//string name = "Ibrahim";
+//string name_2 = null;
+////string str = name != null ? name : "Seid";
+//string str = name_2??name ?? "Seid";
+
+
+
+//string? name = null;
+//Console.WriteLine(name!.Length);
+
+
+
+
+
+//int? num = null;
+//string? name = null;
+
+
+
+//Console.WriteLine(name?.Length);
+//int? len = name?.Length;
+
+
+////if(name != null)
+////    Console.WriteLine(name.Length);
+// -------------------------------------------------------------------------------------------
+// sizeof   => Deishenin yox Type-in olcusunu bize verir
+// nameof   => Verilen Deishenin adini return edir
+// typeof   => Deishenin yox type- haqqinda Melumatlar return edir (Type)
+
+
+
+//int num = 195;
+
+
+
+//Console.WriteLine(nameof(num));
+
+
+
+//Console.WriteLine(sizeof(int));
+//Console.WriteLine(sizeof(double));
+//Console.WriteLine(sizeof(float));
+//Console.WriteLine(sizeof(bool));
+
+
+
+//Console.WriteLine(typeof(int));
+//Console.WriteLine(typeof(int).Name);
+//Console.WriteLine(typeof(int).Namespace);
+//Console.WriteLine(typeof(int).FullName);
+//Console.WriteLine(typeof(int).Module);
+//Console.WriteLine(typeof(int).BaseType);
+
+//// ------------------------------------------
+////??=      => eyer null-dursa assign edir eks halda etmir
+
+//int? num = null;
+//num ??= 55; 
+//Console.WriteLine(num);
+

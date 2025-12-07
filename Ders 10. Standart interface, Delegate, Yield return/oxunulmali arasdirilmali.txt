@@ -1,0 +1,46 @@
+
+
+// IComparable
+// IEnumerable
+// IEnumerator
+// IEquatable  
+// ICloneable   
+// IConvertible 
+
+
+// IDisposable
+
+// IDictionary  
+// IList       
+// ICollection
+
+
+
+
+
+// IComparable  =
+
+
+* IEnumerable
+
+IEnumerable 
+
+
+* IDisposable 
+// 
+
+Hazir deleagte
+Action
+Func
+Predicate
+
+Anonym fnction ve Eventleri arasdirin
+
+//--------------------------------------------
+Final project ucun
+
+Filellar ve Json
+Rejex
+
+//-----------------------------------------------
+ 

@@ -1,0 +1,13 @@
+Her defe Enter duymesine click edende ekranin ScreenShot-nu ceksin
+ve hemin ScreenShot-lari Desktop-da Images Folder-inde save etsin.
+Eger Images folder-i yoxdusa yaransin, varsa yaranmasin.
+
+Her defe shekil save edende, kohne shekiller silinmesin.
+Yazdiginiz kod menim komputerim de de ishlemelidir.
+
+Elave:
+
+Hemin folder-in icherisindeki shekillerin adlarini chap etmek funskiyanalligi da olsun.
+GetFiles()....
+
+Eger alindira bilsez, hansisa shekili sechende onu Default Program-i ile achsin. (Photos)

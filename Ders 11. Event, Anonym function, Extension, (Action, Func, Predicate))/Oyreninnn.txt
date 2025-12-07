@@ -1,0 +1,5 @@
+Event
+Anonym Function (Lambda) => ferqleri
+Extention method
+-------------------------------------
+Linq => Arasdirin

@@ -1,0 +1,1 @@
+https://codebuns.com/csharp-intermediate/rectangular-array/#:~:text=C%23%20rectangular%20array%20is%20an,row%20is%20the%20same%20length.
